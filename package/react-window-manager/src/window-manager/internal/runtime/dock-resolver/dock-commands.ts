@@ -1,6 +1,12 @@
 import { WorkspaceRect } from '../../../model/workspace-types'
 import { WindowMutation } from '../rwm-runtime'
 
+/*
+ * FIND ME
+ * could add a 'drop on area to dock' feature - orchestrate empty slots and auto suggest arbitrary docking 
+ * 'DOCK_WINDOW_ON_LOCATION'
+ * */
+
 export type DockCommands =
   | 'DOCK_WINDOW_RIGHT'
   | 'DOCK_WINDOW_LEFT'

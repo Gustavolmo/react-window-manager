@@ -19,7 +19,9 @@ import { historyCommandResolver, HistoryCommands } from './history-resolver/hist
 /**
  * FIND ME:
  * 
- * Subsystem structure needs formalization
+ * 1. do we need a STACK subsystem? 
+ * 
+ * 2. Subsystem structure needs formalization
   => getDependencies
   => policy
   => stageChanges
