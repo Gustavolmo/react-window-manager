@@ -1,5 +1,7 @@
 # React Window Manager (RWM)
 
+[react-window-manager](https://github.com/Gustavolmo/react-window-manager)
+
 A flexible window management system for React applications.
 
 ---
