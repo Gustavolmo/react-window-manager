@@ -11,8 +11,8 @@ importers:
   frontend:
     dependencies:
       '@gustavolmo/react-window-manager':
-        specifier: latest
-        version: 0.4.3(@types/react@19.2.14)(react-dom@19.2.4(react@19.2.4))(react@19.2.4)
+        specifier: 0.4.4
+        version: 0.4.4(@types/react@19.2.14)(react-dom@19.2.4(react@19.2.4))(react@19.2.4)
       lucide-react:
         specifier: ^0.575.0
         version: 0.575.0(react@19.2.4)
@@ -524,8 +524,8 @@ packages:
     resolution: {integrity: sha512-43/qtrDUokr7LJqoF2c3+RInu/t4zfrpYdoSDfYyhg52rwLV6TnOvdG4fXm7IkSB3wErkcmJS9iEhjVtOSEjjA==}
     engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
 
-  '@gustavolmo/react-window-manager@0.4.3':
-    resolution: {integrity: sha512-CbvlockCKdtTJbplSc+Ym4s9G9K6JeEWQ/FNZ415zidowCdAbf6zktqUwSLby2QWuPwoHcytVvIjuRvmThopww==}
+  '@gustavolmo/react-window-manager@0.4.4':
+    resolution: {integrity: sha512-tw5Hdd/a5r4mzS1N7hPsrjabLUf/yHxo8cD/50VruC2oa/oCXKObtlF/7Cwy2y3P9VYZHItIynqDkwpeFRIoEQ==}
     peerDependencies:
       react: ^19.0.0
       react-dom: ^19.0.0
@@ -2009,7 +2009,7 @@ snapshots:
       '@eslint/core': 0.17.0
       levn: 0.4.1
 
-  '@gustavolmo/react-window-manager@0.4.3(@types/react@19.2.14)(react-dom@19.2.4(react@19.2.4))(react@19.2.4)':
+  '@gustavolmo/react-window-manager@0.4.4(@types/react@19.2.14)(react-dom@19.2.4(react@19.2.4))(react@19.2.4)':
     dependencies:
       react: 19.2.4
       react-dom: 19.2.4(react@19.2.4)
