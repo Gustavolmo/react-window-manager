@@ -1,11 +1,11 @@
 import { Github } from 'lucide-react'
 import { WorkspaceLayout } from '@gustavolmo/react-window-manager'
-import StartRwmWindow from './components/windows/start-rwm-window/start-rwm-window'
-import UsageWindow from './components/windows/usage-window/usage-window'
-import ApiWindow from './components/windows/api-window/api-window'
-import ApiButton from './components/windows/api-window/api-button'
-import UsageButton from './components/windows/usage-window/usage-button'
-import StartButton from './components/windows/start-rwm-window/start-rwm-button'
+import StartRwmWindow from './components/windows/start-rwm-window/start-rwm-window.js'
+import UsageWindow from './components/windows/usage-window/usage-window.js'
+import ApiWindow from './components/windows/api-window/api-window.js'
+import ApiButton from './components/windows/api-window/api-button.js'
+import UsageButton from './components/windows/usage-window/usage-button.js'
+import StartButton from './components/windows/start-rwm-window/start-rwm-button.js'
 
 export default function Home() {
 

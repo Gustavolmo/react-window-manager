@@ -4,10 +4,10 @@ import {
   RwmWindowProps,
   WindowRegistration,
   WindowStore,
-} from '../model/window-types'
-import WindowLayout from '../internal/features/window-layout'
-import WindowButton from '../internal/features/window-button'
-import { windowRegistry } from './window-registry'
+} from '../model/window-types.js'
+import WindowLayout from '../internal/features/window-layout.js'
+import WindowButton from '../internal/features/window-button.js'
+import { windowRegistry } from './window-registry.js'
 
 const defaultMinWidth = 256
 const defaultMinHeight = 64

@@ -1,8 +1,8 @@
-import { dockApi } from './internal/features/docking/docking-api'
-import { focusApi } from './internal/features/focus/focus-api'
-import { wsApi } from './internal/features/workspace/workspace-api'
-import { useWorkspaceState } from './internal/features/workspace/workspace-state'
-import { windowRegistry } from './registration/window-registry'
+import { dockApi } from './internal/features/docking/docking-api.js'
+import { focusApi } from './internal/features/focus/focus-api.js'
+import { wsApi } from './internal/features/workspace/workspace-api.js'
+import { useWorkspaceState } from './internal/features/workspace/workspace-state.js'
+import { windowRegistry } from './registration/window-registry.js'
 
 const { updateWsSize, ...publicWsApi } = wsApi
 

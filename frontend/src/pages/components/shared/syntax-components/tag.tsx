@@ -1,8 +1,8 @@
 import { ReactNode } from 'react'
-import Strg from './strg'
-import Wht from './colors/wht'
-import Blue from './colors/blue'
-import Teal from './colors/teal'
+import Strg from './strg.js'
+import Wht from './colors/wht.js'
+import Blue from './colors/blue.js'
+import Teal from './colors/teal.js'
 
 type props = {
   s: string

@@ -1,7 +1,7 @@
-import { windowRegistry } from '../../../registration/window-registry'
-import { cursorPosition } from '../../features/cursor/cursor-state'
-import { useWorkspaceState } from '../../features/workspace/workspace-state'
-import { WindowMutation } from '../rwm-runtime'
+import { windowRegistry } from '../../../registration/window-registry.js'
+import { cursorPosition } from '../../features/cursor/cursor-state.js'
+import { useWorkspaceState } from '../../features/workspace/workspace-state.js'
+import { WindowMutation } from '../rwm-runtime.js'
 
 export type RafDragCommands = 'LOOP_DRAG'
 

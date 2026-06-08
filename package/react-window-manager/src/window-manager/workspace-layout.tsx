@@ -1,11 +1,11 @@
 import { useEffect, useRef } from 'react'
-import { useWorkspaceState } from './internal/features/workspace/workspace-state'
-import DockingControls from './internal/features/docking/docking-controls'
-import { resizeApi } from './internal/features/resizing/resizing-api'
-import { CursorMoveListener } from './internal/features/cursor/cursor-move-listener'
-import WorkspaceResizeListener from './internal/features/workspace/workspace-resize-listener'
-import { dragApi } from './internal/features/drag/drag-api'
-import { HistoryKeysListener } from './internal/features/history/history-keys-listener'
+import { useWorkspaceState } from './internal/features/workspace/workspace-state.js'
+import DockingControls from './internal/features/docking/docking-controls.js'
+import { resizeApi } from './internal/features/resizing/resizing-api.js'
+import { CursorMoveListener } from './internal/features/cursor/cursor-move-listener.js'
+import WorkspaceResizeListener from './internal/features/workspace/workspace-resize-listener.js'
+import { dragApi } from './internal/features/drag/drag-api.js'
+import { HistoryKeysListener } from './internal/features/history/history-keys-listener.js'
 
 type Props = {
   children: React.ReactNode

@@ -1,7 +1,7 @@
 import { useState } from 'react'
-import { windowRegistry } from '../../../registration/window-registry'
-import { useWorkspaceState } from '../workspace/workspace-state'
-import { dockApi } from './docking-api'
+import { windowRegistry } from '../../../registration/window-registry.js'
+import { useWorkspaceState } from '../workspace/workspace-state.js'
+import { dockApi } from './docking-api.js'
 
 export default function DockingControls() {
   const [isHovering, setIsHovering] = useState(false)

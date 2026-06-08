@@ -1,6 +1,6 @@
-import { ResponsiveSizes } from '../../../model/workspace-types'
-import { rwmRuntime } from '../../runtime/rwm-runtime'
-import { WorkspaceCtx } from '../../runtime/workspace-resolver/workspace-commands'
+import { ResponsiveSizes } from '../../../model/workspace-types.js'
+import { rwmRuntime } from '../../runtime/rwm-runtime.js'
+import { WorkspaceCtx } from '../../runtime/workspace-resolver/workspace-commands.js'
 
 export const wsApi = {
   /**

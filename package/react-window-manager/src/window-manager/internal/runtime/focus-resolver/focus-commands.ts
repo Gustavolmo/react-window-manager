@@ -1,5 +1,5 @@
-import { windowRegistry } from '../../../registration/window-registry'
-import { BatchMutation, WindowMutation, WorkspaceMutation } from '../rwm-runtime'
+import { windowRegistry } from '../../../registration/window-registry.js'
+import { BatchMutation, WindowMutation, WorkspaceMutation } from '../rwm-runtime.js'
 
 export type FocusCommands = 'FOCUS_WINDOW' | 'CLOSE_WINDOW_AND_REFOCUS'
 

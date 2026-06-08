@@ -1,5 +1,5 @@
-import { BatchMutation, WindowMutation } from '../rwm-runtime'
-import { appHistory } from './app-history'
+import { BatchMutation, WindowMutation } from '../rwm-runtime.js'
+import { appHistory } from './app-history.js'
 
 export type HistoryCommands = 'APPLY_PREVIOUS' | 'APPLY_NEXT' | 'CLEAR_HISTORY'
 

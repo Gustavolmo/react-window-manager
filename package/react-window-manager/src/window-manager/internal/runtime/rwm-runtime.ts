@@ -1,20 +1,20 @@
-import { ResizeDirection, WindowStore } from '../../model/window-types'
-import { windowRegistry } from '../../registration/window-registry'
-import { useWorkspaceState } from '../features/workspace/workspace-state'
-import { dockCommandResolver, DockCommands } from './dock-resolver/dock-commands'
-import { rafDragLoopResolver, RafDragCommands } from './drag-resolver/drag-loop'
-import { dragCommandResolver, DragCommands } from './drag-resolver/drag-commands'
-import { focusCommandResolver, FocusCommands } from './focus-resolver/focus-commands'
+import { ResizeDirection, WindowStore } from '../../model/window-types.js'
+import { windowRegistry } from '../../registration/window-registry.js'
+import { useWorkspaceState } from '../features/workspace/workspace-state.js'
+import { dockCommandResolver, DockCommands } from './dock-resolver/dock-commands.js'
+import { rafDragLoopResolver, RafDragCommands } from './drag-resolver/drag-loop.js'
+import { dragCommandResolver, DragCommands } from './drag-resolver/drag-commands.js'
+import { focusCommandResolver, FocusCommands } from './focus-resolver/focus-commands.js'
 import {
   workspaceCommandResolver,
   WorkspaceCommands,
   WorkspaceCtx,
-} from './workspace-resolver/workspace-commands'
-import { resizeCommandResolver, ResizeCommands } from './resize-resolver/resize-commands'
-import { RafResizeCommands, rafResizeLoopResolver } from './resize-resolver/resize-loop'
-import { WorkspaceStore } from '../../model/workspace-types'
-import { HistorySnapshot, saveSnapshot } from './history-resolver/app-history'
-import { historyCommandResolver, HistoryCommands } from './history-resolver/history-commands'
+} from './workspace-resolver/workspace-commands.js'
+import { resizeCommandResolver, ResizeCommands } from './resize-resolver/resize-commands.js'
+import { RafResizeCommands, rafResizeLoopResolver } from './resize-resolver/resize-loop.js'
+import { WorkspaceStore } from '../../model/workspace-types.js'
+import { HistorySnapshot, saveSnapshot } from './history-resolver/app-history.js'
+import { historyCommandResolver, HistoryCommands } from './history-resolver/history-commands.js'
 
 /**
  * FIND ME:

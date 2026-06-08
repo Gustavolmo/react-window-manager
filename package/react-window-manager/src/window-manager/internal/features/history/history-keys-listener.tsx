@@ -1,5 +1,5 @@
 import { useEffect } from 'react'
-import { appHistoryApi } from './history-api'
+import { appHistoryApi } from './history-api.js'
 
 export function HistoryKeysListener() {
   useEffect(() => {

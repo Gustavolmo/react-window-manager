@@ -1,10 +1,10 @@
-import { WindowStore } from '../../../model/window-types'
-import { WorkspaceRect } from '../../../model/workspace-types'
-import { windowRegistry } from '../../../registration/window-registry'
-import { cursorPosition } from '../../features/cursor/cursor-state'
-import { useWorkspaceState } from '../../features/workspace/workspace-state'
-import { WindowMutation } from '../rwm-runtime'
-import { resolveNeighbourResizeLimit } from './resize-loop-rules'
+import { WindowStore } from '../../../model/window-types.js'
+import { WorkspaceRect } from '../../../model/workspace-types.js'
+import { windowRegistry } from '../../../registration/window-registry.js'
+import { cursorPosition } from '../../features/cursor/cursor-state.js'
+import { useWorkspaceState } from '../../features/workspace/workspace-state.js'
+import { WindowMutation } from '../rwm-runtime.js'
+import { resolveNeighbourResizeLimit } from './resize-loop-rules.js'
 
 export type RafResizeCommands = 'LOOP_RESIZE'
 type RafResizeResolver = Record<

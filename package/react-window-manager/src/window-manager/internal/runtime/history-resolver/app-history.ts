@@ -1,7 +1,7 @@
-import { WindowStore } from '../../../model/window-types'
-import { WorkspaceStore } from '../../../model/workspace-types'
-import { windowRegistry } from '../../../registration/window-registry'
-import { useWorkspaceState } from '../../features/workspace/workspace-state'
+import { WindowStore } from '../../../model/window-types.js'
+import { WorkspaceStore } from '../../../model/workspace-types.js'
+import { windowRegistry } from '../../../registration/window-registry.js'
+import { useWorkspaceState } from '../../features/workspace/workspace-state.js'
 
 export const MAX_HISTORY = 100
 const excludedCommands = [
