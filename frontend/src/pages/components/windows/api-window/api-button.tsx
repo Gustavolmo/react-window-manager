@@ -1,5 +1,5 @@
 import { Unplug } from "lucide-react";
-import { apiRefereceWin } from "../../../../rwm/init-rwm";
+import { apiRefereceWin } from "../../../../rwm/init-rwm.js";
 
 export default function ApiButton() {
   return (

@@ -1,7 +1,7 @@
-import { ResizeDirection } from '../../../model/window-types'
-import { windowRegistry } from '../../../registration/window-registry'
-import { resizeApi } from './resizing-api'
-import { resizeOrchestrator } from '../grid/grid-orchestrator'
+import { ResizeDirection } from '../../../model/window-types.js'
+import { windowRegistry } from '../../../registration/window-registry.js'
+import { resizeApi } from './resizing-api.js'
+import { resizeOrchestrator } from '../grid/grid-orchestrator.js'
 
 type Props = {
   winId: string

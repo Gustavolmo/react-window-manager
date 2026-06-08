@@ -1,5 +1,5 @@
 import { create } from 'zustand'
-import { WorkspaceStore } from '../../../model/workspace-types'
+import { WorkspaceStore } from '../../../model/workspace-types.js'
 
 export const useWorkspaceState = create<WorkspaceStore>((set, get) => ({
   wsElement: null,

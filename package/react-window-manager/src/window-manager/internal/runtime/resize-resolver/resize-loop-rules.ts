@@ -1,5 +1,5 @@
-import { ResizeDirection } from '../../../model/window-types'
-import { windowRegistry } from '../../../registration/window-registry'
+import { ResizeDirection } from '../../../model/window-types.js'
+import { windowRegistry } from '../../../registration/window-registry.js'
 
 export const resolveNeighbourResizeLimit = (activeWinId: string, direction: ResizeDirection) => {
   switch (direction) {

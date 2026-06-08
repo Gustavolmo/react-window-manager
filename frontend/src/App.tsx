@@ -1,4 +1,4 @@
-import Home from './pages/home'
+import Home from './pages/home.js'
 import './App.css'
 
 export default function App() {

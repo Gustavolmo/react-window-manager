@@ -1,5 +1,5 @@
-import { windowRegistry } from '../../../registration/window-registry'
-import { rafRuntime, rwmRuntime } from '../../runtime/rwm-runtime'
+import { windowRegistry } from '../../../registration/window-registry.js'
+import { rafRuntime, rwmRuntime } from '../../runtime/rwm-runtime.js'
 
 export const dragApi = {
   startDrag: (targetWinId: string) => {

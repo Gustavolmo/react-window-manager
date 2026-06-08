@@ -1,5 +1,5 @@
 import { CodeXml } from "lucide-react";
-import { usageWin } from "../../../../rwm/init-rwm";
+import { usageWin } from "../../../../rwm/init-rwm.js";
 
 export default function UsageButton() {
   return (

@@ -1,5 +1,5 @@
-import { windowRegistry } from '../../registration/window-registry'
-import { focusApi } from './focus/focus-api'
+import { windowRegistry } from '../../registration/window-registry.js'
+import { focusApi } from './focus/focus-api.js'
 
 export type WindowButtonProps = {
   children: React.ReactNode

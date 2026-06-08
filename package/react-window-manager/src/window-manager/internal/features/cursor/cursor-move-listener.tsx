@@ -1,5 +1,5 @@
 import { useEffect } from 'react'
-import { setCursorPosition } from './cursor-state'
+import { setCursorPosition } from './cursor-state.js'
 
 export function CursorMoveListener() {
   useEffect(() => {

@@ -1,6 +1,6 @@
 import { JSX } from 'react'
-import { WindowLayoutProps } from '../internal/features/window-layout'
-import { WindowButtonProps } from '../internal/features/window-button'
+import { WindowLayoutProps } from '../internal/features/window-layout.js'
+import { WindowButtonProps } from '../internal/features/window-button.js'
 import { StoreApi, UseBoundStore } from 'zustand'
 
 export type RwmWindowProps = Omit<WindowLayoutProps, 'winId'>

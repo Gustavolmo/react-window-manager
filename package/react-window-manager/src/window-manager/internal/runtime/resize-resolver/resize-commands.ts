@@ -1,6 +1,6 @@
-import { ResizeDirection } from '../../../model/window-types'
-import { windowRegistry } from '../../../registration/window-registry'
-import { WindowMutation } from '../rwm-runtime'
+import { ResizeDirection } from '../../../model/window-types.js'
+import { windowRegistry } from '../../../registration/window-registry.js'
+import { WindowMutation } from '../rwm-runtime.js'
 
 export type ResizeCommands = 'ENABLE_RESIZE' | 'DISABLE_RESIZE'
 

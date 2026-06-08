@@ -1,13 +1,13 @@
 import { useEffect, useRef } from 'react'
-import { IconWinMinimize, IconWinDemaximize, IconWinMaximize } from '../assets/svg-win-icons'
-import ResizingControls from './resizing/resizing-controls'
-import { windowRegistry } from '../../registration/window-registry'
-import { dockApi } from './docking/docking-api'
-import DragHandle from './drag/drag-handle'
-import { useWorkspaceState } from './workspace/workspace-state'
-import { focusApi } from './focus/focus-api'
-import { DockPosition } from '../../model/window-types'
-import { appHistoryApi } from './history/history-api'
+import { IconWinMinimize, IconWinDemaximize, IconWinMaximize } from '../assets/svg-win-icons.js'
+import ResizingControls from './resizing/resizing-controls.js'
+import { windowRegistry } from '../../registration/window-registry.js'
+import { dockApi } from './docking/docking-api.js'
+import DragHandle from './drag/drag-handle.js'
+import { useWorkspaceState } from './workspace/workspace-state.js'
+import { focusApi } from './focus/focus-api.js'
+import { DockPosition } from '../../model/window-types.js'
+import { appHistoryApi } from './history/history-api.js'
 
 export type WindowLayoutProps = {
   children: React.ReactNode

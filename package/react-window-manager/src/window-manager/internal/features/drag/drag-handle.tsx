@@ -1,5 +1,5 @@
-import { dockApi } from '../docking/docking-api'
-import { dragApi } from './drag-api'
+import { dockApi } from '../docking/docking-api.js'
+import { dragApi } from './drag-api.js'
 
 type Props = {
   winId: string

@@ -1,5 +1,5 @@
-import { WorkspaceRect } from '../../../model/workspace-types'
-import { WindowMutation } from '../rwm-runtime'
+import { WorkspaceRect } from '../../../model/workspace-types.js'
+import { WindowMutation } from '../rwm-runtime.js'
 
 /*
  * FIND ME

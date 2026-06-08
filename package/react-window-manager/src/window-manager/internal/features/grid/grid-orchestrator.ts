@@ -1,7 +1,7 @@
-import { ResizeDirection, WindowStore } from '../../../model/window-types'
-import { windowRegistry } from '../../../registration/window-registry'
-import { resizeApi } from '../resizing/resizing-api'
-import { useWorkspaceState } from '../workspace/workspace-state'
+import { ResizeDirection, WindowStore } from '../../../model/window-types.js'
+import { windowRegistry } from '../../../registration/window-registry.js'
+import { resizeApi } from '../resizing/resizing-api.js'
+import { useWorkspaceState } from '../workspace/workspace-state.js'
 
 const tolerance = 4
 

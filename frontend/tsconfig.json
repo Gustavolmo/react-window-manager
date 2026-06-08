@@ -6,9 +6,7 @@
   ],
 
   "compilerOptions": {
-  "baseUrl": ".",
-  "paths": {
-    "@react-window-manager/*": ["../packages/react-window-manager/*"]
-  }
+    "module": "nodenext",
+    "baseUrl": ".",
   }
 }

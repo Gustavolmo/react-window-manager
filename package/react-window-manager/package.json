@@ -11,7 +11,6 @@
       "types": "./dist/index.d.ts",
       "import": "./dist/index.js"
     },
-    "./*": "./dist/*.js",
     "./index.css": "./dist/index.css"
   },
   "files": [
@@ -42,7 +41,7 @@
     "build:types": "tsc -p tsconfig.json --emitDeclarationOnly",
     "build:css": "tailwindcss -c tailwind.config.js -i ./src/index.css -o ./dist/index.css --minify",
     "build:all": "pnpm run build && pnpm run build:types && pnpm run build:css",
-    "dev": "pnpm run dev:js & pnpm run dev:css",
+    "dev": "pnpm run dev:css & pnpm run dev:js",
     "dev:js": "tsup --watch",
     "dev:css": "tailwindcss -c tailwind.config.js -i ./src/index.css -o ./dist/index.css --watch",
     "lint": "eslint src --ext .ts,.tsx",

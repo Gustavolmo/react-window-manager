@@ -1,5 +1,5 @@
 import { ArrowDownToLine } from 'lucide-react'
-import { startRwmWin } from '../../../../rwm/init-rwm'
+import { startRwmWin } from '../../../../rwm/init-rwm.js'
 
 export default function StartButton() {
   return (

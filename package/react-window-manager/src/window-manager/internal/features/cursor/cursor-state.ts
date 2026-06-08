@@ -1,5 +1,3 @@
-import { create } from 'zustand'
-
 type CursorState = {
   x: number
   y: number

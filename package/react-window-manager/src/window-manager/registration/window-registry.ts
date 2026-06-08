@@ -1,4 +1,4 @@
-import { WindowRegistry } from '../model/window-types'
+import { WindowRegistry } from '../model/window-types.js'
 
 export const windowRegistry: WindowRegistry = {}
 

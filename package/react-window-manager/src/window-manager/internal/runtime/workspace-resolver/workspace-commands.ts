@@ -1,7 +1,7 @@
-import { ResponsiveSizes } from '../../../model/workspace-types'
-import { windowRegistry } from '../../../registration/window-registry'
-import { useWorkspaceState } from '../../features/workspace/workspace-state'
-import { BatchMutation, WindowMutation, WorkspaceMutation } from '../rwm-runtime'
+import { ResponsiveSizes } from '../../../model/workspace-types.js'
+import { windowRegistry } from '../../../registration/window-registry.js'
+import { useWorkspaceState } from '../../features/workspace/workspace-state.js'
+import { BatchMutation, WindowMutation, WorkspaceMutation } from '../rwm-runtime.js'
 
 export type WorkspaceCommands =
   | 'UPDATE_WORKSPACE_SIZE'

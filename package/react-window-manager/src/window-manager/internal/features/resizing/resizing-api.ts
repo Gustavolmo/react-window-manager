@@ -1,6 +1,6 @@
-import { ResizeDirection } from '../../../model/window-types'
-import { windowRegistry } from '../../../registration/window-registry'
-import { rafRuntime, rwmRuntime } from '../../runtime/rwm-runtime'
+import { ResizeDirection } from '../../../model/window-types.js'
+import { windowRegistry } from '../../../registration/window-registry.js'
+import { rafRuntime, rwmRuntime } from '../../runtime/rwm-runtime.js'
 
 export const resizeApi = {
   startResize: (winId: string, direction: ResizeDirection) => {

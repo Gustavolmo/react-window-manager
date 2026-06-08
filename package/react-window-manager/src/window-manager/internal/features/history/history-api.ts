@@ -1,4 +1,4 @@
-import { rwmRuntime } from '../../runtime/rwm-runtime'
+import { rwmRuntime } from '../../runtime/rwm-runtime.js'
 
 export const appHistoryApi = {
   moveToPreviousSnapshot: () => {
