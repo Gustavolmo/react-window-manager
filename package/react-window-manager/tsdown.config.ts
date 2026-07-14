@@ -1,4 +1,4 @@
-import { defineConfig } from 'tsup';
+import { defineConfig } from 'tsdown'
 
 export default defineConfig({
   entry: ['src/index.ts'],
@@ -8,6 +8,5 @@ export default defineConfig({
   clean: true,
   external: ['react', 'react-dom'],
   target: 'es2022',
-  splitting: false,
-  outDir: "dist",
-});
+  outDir: 'dist',
+})

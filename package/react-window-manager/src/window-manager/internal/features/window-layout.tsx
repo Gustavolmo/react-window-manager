@@ -158,21 +158,15 @@ export default function WindowLayout({
           style={{
             backgroundColor: style?.navBackgroundColor,
           }}
-          className={`h-[32px] w-full flex items-center
-            ${
-              navbarClassName
-                ? navbarClassName
-                : `bg-neutral-800 ${isActive ? 'brightness-100' : 'brightness-150'}`
-            } 
+          className={`
+            h-[32px] w-full flex items-center
+            ${isActive ? 'brightness-100' : 'brightness-150'}
+            ${navbarClassName ? navbarClassName : `bg-neutral-800 text-white text-sm`} 
           `}
         >
-          <div className="shrink h-8 px-2 text-white flex items-center text-sm truncate min-w-0">
-            {windowName}
-          </div>
+          <div className="shrink h-8 px-2 flex items-center truncate min-w-0">{windowName}</div>
 
-          <div className="h-8 px-2 text-white flex items-center text-sm truncate min-w-0">
-            {navbarChildren}
-          </div>
+          <div className="h-8 px-2 flex items-center truncate min-w-0">{navbarChildren}</div>
 
           <DragHandle winId={winId} />
 
@@ -186,7 +180,7 @@ export default function WindowLayout({
         <div className={`relative w-full h-[calc(100%-32px)] overflow-auto select-text`}>
           {children}
         </div>
-      </div>{' '}
+      </div>
     </>
   )
 }

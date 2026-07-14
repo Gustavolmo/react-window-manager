@@ -1,6 +1,6 @@
 {
   "name": "@gustavolmo/react-window-manager",
-  "version": "0.4.4",
+  "version": "0.4.5",
   "private": false,
   "license": "MIT",
   "type": "module",
@@ -8,8 +8,8 @@
   "types": "./dist/index.d.ts",
   "exports": {
     ".": {
-      "types": "./dist/index.d.ts",
-      "import": "./dist/index.js"
+      "types": "./dist/index.d.mts",
+      "import": "./dist/index.mjs"
     },
     "./index.css": "./dist/index.css"
   },
@@ -24,25 +24,26 @@
     "zustand": "^5.0.3"
   },
   "devDependencies": {
-    "tsup": "^6.6.0",
-    "typescript": "~5.7.2",
-    "react": "^19.0.0",
-    "react-dom": "^19.0.0",
     "@types/react": "^19.0.8",
     "@types/react-dom": "^19.0.3",
-    "tailwindcss": "^3.4.17",
+    "concurrently": "^10.0.3",
     "eslint": "^9.19.0",
     "eslint-plugin-react-hooks": "^5.0.0",
     "eslint-plugin-react-refresh": "^0.4.18",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "tailwindcss": "^3.4.17",
+    "tsdown": "^0.22.7",
+    "typescript": "~5.7.2",
     "typescript-eslint": "^8.22.0"
   },
   "scripts": {
-    "build": "tsup",
+    "build": "tsdown",
     "build:types": "tsc -p tsconfig.json --emitDeclarationOnly",
     "build:css": "tailwindcss -c tailwind.config.js -i ./src/index.css -o ./dist/index.css --minify",
     "build:all": "pnpm run build && pnpm run build:types && pnpm run build:css",
-    "dev": "pnpm run dev:css & pnpm run dev:js",
-    "dev:js": "tsup --watch",
+    "dev": "concurrently \"pnpm run dev:css\" \"pnpm run dev:js\"",
+    "dev:js": "tsdown --watch",
     "dev:css": "tailwindcss -c tailwind.config.js -i ./src/index.css -o ./dist/index.css --watch",
     "lint": "eslint src --ext .ts,.tsx",
     "prepublishOnly": "pnpm run build:all",
