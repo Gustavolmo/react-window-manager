@@ -186,7 +186,7 @@ export default function WindowLayout({
         <div className={`relative w-full h-[calc(100%-32px)] overflow-auto select-text`}>
           {children}
         </div>
-      </div>{' '}
+      </div>
     </>
   )
 }
